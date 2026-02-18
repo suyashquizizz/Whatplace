@@ -1,0 +1,19 @@
+{
+  "name": "whatplace",
+  "version": "1.0.0",
+  "description": "Chrome extension: find where a video or image was shot (city-level geolocation) from the current frame. Works on normal pages and **embedded YouTube/Vimeo** (tab capture).",
+  "main": "content.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "onnxruntime-web": "^1.24.1"
+  }
+}

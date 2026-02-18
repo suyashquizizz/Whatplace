@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>WhatPlace Options</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      max-width: 480px;
+      margin: 24px auto;
+      padding: 0 24px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      color: #1a1a1a;
+    }
+    h1 { font-size: 20px; margin-bottom: 8px; }
+    p.sub { color: #64748b; margin-bottom: 20px; }
+    label { display: block; margin-bottom: 6px; font-weight: 500; }
+    select, input[type="text"] {
+      width: 100%;
+      padding: 8px 12px;
+      margin-bottom: 16px;
+      font-size: 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #fff;
+      background: #2563eb;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover { background: #1d4ed8; }
+    .saved { margin-top: 12px; color: #059669; font-size: 13px; }
+    .hint { font-size: 12px; color: #64748b; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <h1>WhatPlace Options</h1>
+  <p class="sub">Choose how to geolocate images. Local runs in the browser (no API). Cloud uses Picarta for better accuracy.</p>
+
+  <label for="mode">Mode</label>
+  <select id="mode">
+    <option value="local">Local (no API) – default</option>
+    <option value="cloud">Cloud (Picarta – better accuracy)</option>
+  </select>
+
+  <div id="tokenRow">
+    <label for="token">Picarta API token</label>
+    <input type="text" id="token" placeholder="Your API token (get one at picarta.ai)" autocomplete="off">
+    <p class="hint">Picarta offers a free tier (e.g. 100 API calls/month).</p>
+  </div>
+
+  <button id="save">Save</button>
+  <div id="saved" class="saved" style="display:none;">Saved.</div>
+
+  <script src="options.js"></script>
+</body>
+</html>
